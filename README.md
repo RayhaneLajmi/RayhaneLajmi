@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banner.svg" width="100%" alt="Rayhane Lajmi — Network Automation · Cybersecurity · Telecom" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=00B4D8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Rayhane+Lajmi+%F0%9F%91%8B;Network+%26+Telecom+Engineering+Student;Network+Automation+%7C+Cybersecurity;Building+tools+that+talk+to+routers" alt="Typing intro" />
 
 <p>
