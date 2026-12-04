@@ -63,6 +63,36 @@
 </tr>
 </table>
 
+### 🔍 [net-drift-detector](https://github.com/RayhaneLajmi/net-drift-detector) — catch unauthorized router changes
+
+> Compares every device's running config against a golden baseline and grades each change by risk: a new admin account or Telnet is **CRITICAL**, a description edit is **LOW**.
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+- 🧹 Per-vendor **noise filtering** (timestamps, byte counts, wrapped lines) so only real changes count
+- 🧭 **Section-aware** diffs: knows `transport input telnet` sits inside `line vty 0 4`
+- 🚨 YAML **severity rules**, and **Slack / Discord / email** alerts sent once per incident, not on every run
+- 🔐 Secrets **redacted** before anything is printed, stored or sent
+- 📈 SQLite history and a **FastAPI timeline UI**
+- ✅ 62 tests, **CI** on Python 3.10–3.13 · try it with `netdrift check --mock`, no lab needed
+
+</td>
+<td width="45%" valign="top">
+
+<a href="https://github.com/RayhaneLajmi/net-drift-detector"><img src="https://raw.githubusercontent.com/RayhaneLajmi/net-drift-detector/main/docs/timeline.png" alt="netdrift timeline UI" /></a>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Netmiko](https://img.shields.io/badge/SSH-Netmiko-4D4D4D?style=flat-square&logo=gnubash&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+</td>
+</tr>
+</table>
+
 ---
 
 ### 🛠️ Tech stack
